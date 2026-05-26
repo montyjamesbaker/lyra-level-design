@@ -1,17 +1,27 @@
-Lyra Sample Game
-===
+<h1>Lyra Level Design</h1>
 
-Content Information
-----
-When downloading Lyra Source code from git, the content folders are not included.
-
-To make use of the Lyra source code, you will need to download the content from the Unreal Marketplace through the Epic Games Launcher.
-
-For more information please visit the [Unreal Engine Lyra documentation](https://docs.unrealengine.com/5.0/en-US/lyra-sample-game-in-unreal-engine/)
-
-Once installed, simply copy the content folder inside your solution directory and you should be good to go.
+<h2>Description</h2>
+A whiteboxed 3D level made using the future shooter package Lyra.<br><br>
+The level was made with BSP geometry, and is designed for 8v8 team deathmatch games.<br><br>
+<img width="800" height="447" alt="LyraLevelTerribleAimClip" src="https://github.com/user-attachments/assets/39429cc3-1289-4c71-812a-5bc6e1b0404a" />
 
 
-Additional Information
-----
-See the [Unreal Engine README](../../../README.md) at the root of the repository for [Licensing](../../../README.md#licensing) and [Contributing](../../../README.md#contributions) information.
+<h2>Level Map</h2>
+<img width="2195" height="1179" alt="LyraLevelDesignMap" src="https://github.com/user-attachments/assets/3142e123-17d2-42a8-b633-c352fec9fd77" /><br>
+
+
+
+
+<h2>Languages and Utilities Used</h2>
+- <b>Unreal Engine 5.3</b><br>
+- <b>C++</b> 
+
+<!--
+ ```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
+```
+--!>
