@@ -14,7 +14,7 @@ The level was made with BSP geometry, and is designed for 8v8 team deathmatch ga
 
 <h2>Languages and Utilities Used</h2>
 - <b>Unreal Engine 5.3</b><br>
-- <b>C++</b> 
+- <b>Blueprint Visual Scripting</b> 
 
 <!--
  ```diff
