@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-ShooterCoreRuntime.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\s4303352\Documents\GitHub\ct5016-assignment-1-lyra-level-design-s4303352\Intermediate\Build\Win64\x64\LyraEditor\Development\UnrealEd\SharedPCH.UnrealEd.Cpp20.h.obj"
+"C:\Users\s4303352\Documents\GitHub\ct5016-assignment-1-lyra-level-design-s4303352\Plugins\GameFeatures\ShooterCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\ShooterCoreRuntime\Module.ShooterCoreRuntime.cpp.obj"
+"C:\Users\s4303352\Documents\GitHub\ct5016-assignment-1-lyra-level-design-s4303352\Plugins\GameFeatures\ShooterCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\ShooterCoreRuntime\ControlPointStatusMessage.gen.cpp.obj"
+"C:\Users\s4303352\Documents\GitHub\ct5016-assignment-1-lyra-level-design-s4303352\Plugins\GameFeatures\ShooterCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\ShooterCoreRuntime\IAimAssistTargetInterface.gen.cpp.obj"
+"C:\Users\s4303352\Documents\GitHub\ct5016-assignment-1-lyra-level-design-s4303352\Plugins\GameFeatures\ShooterCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\ShooterCoreRuntime\ShooterCoreRuntime.init.gen.cpp.obj"
+"C:\Users\s4303352\Documents\GitHub\ct5016-assignment-1-lyra-level-design-s4303352\Plugins\GameFeatures\ShooterCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\ShooterCoreRuntime\Default.rc2.res"
+/OUT:"C:\Users\s4303352\Documents\GitHub\ct5016-assignment-1-lyra-level-design-s4303352\Plugins\GameFeatures\ShooterCore\Intermediate\Build\Win64\x64\UnrealEditor\Development\ShooterCoreRuntime\UnrealEditor-ShooterCoreRuntime.lib"
